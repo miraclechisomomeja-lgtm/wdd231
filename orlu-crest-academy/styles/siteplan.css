@@ -1,0 +1,166 @@
+/* CSS Variables */
+:root {
+    --primary-color: #702C3B;
+    --secondary-color: #D8C3A5;
+    --white-color: #FFFFFF;
+    --light-color: #F8F5F2;
+    --text-color: #292929;
+}
+
+/* General Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--light-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+}
+
+/* Main Content */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Sections */
+section {
+    background-color: var(--white-color);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-left: 5px solid var(--primary-color);
+}
+
+/* Headings */
+h2,
+h3 {
+    font-family: Georgia, serif;
+    color: var(--primary-color);
+}
+
+figure {
+    margin: 1.5rem 0;
+    text-align: center;
+}
+
+.mobile-view {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
+
+.desktop-view {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+
+}
+
+/* Typography Examples */
+.georgia-example {
+    font-family: Georgia, serif;
+}
+
+.arial-example {
+    font-family: Arial, sans-serif;
+}
+
+.color-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.color-card {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: var(--white);
+}
+
+.color-card h3,
+.color-card p {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.color-sample {
+    height: 80px;
+}
+
+.burgundy .color-sample {
+    background-color: var(--primary-color);
+}
+
+.champagne .color-sample {
+    background-color: var(--secondary-color);
+}
+
+.white .color-sample {
+    background-color: var(--white);
+    border-bottom: 1px solid #d1d5db;
+}
+
+.warm-light .color-sample {
+    background-color: var(--light-color);
+}
+
+.dark-grey .color-sample {
+    background-color: var(--text-color);
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 1.5rem 1rem;
+    margin-top: 2rem;
+    text-align: center;
+    font-family: Arial, sans-serif;
+
+}
+
+footer p {
+    margin: 0;
+}
+
+@media screen and (min-width: 38rem) {
+    main {
+        padding: 0 1.5rem;
+    }
+
+    section {
+        padding: 2rem;
+    }
+
+    header {
+        padding: 3rem 1rem;
+    }
+
+    .color-grid {
+        grid-template-columns: repeat(3, 1fr);
+
+    }
+
+}
+
+@media screen and (min-width: 1024px) {
+    .color-grid {
+        grid-template-columns: repeat(5, 1fr);
+
+    }
+}
