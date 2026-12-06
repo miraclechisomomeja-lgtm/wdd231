@@ -48,7 +48,7 @@ function displayPlaces(places) {
         </figure>
         <p>${place.description}</p>
         <address>${place.address}</address>
-        <a href="${place.url}" target="_blank" rel="noopener noreferrer" arial-label="Learn More about ${place.name}">Learn More</a>
+        <a href="${place.url}" target="_blank" rel="noopener noreferrer"> Learn More - ${place.name}</a>
     `;
 
         discoverCards.appendChild(card);

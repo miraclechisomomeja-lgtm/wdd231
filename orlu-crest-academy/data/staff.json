@@ -1,0 +1,347 @@
+[
+    {
+        "id": 1,
+        "name": "Mr. Emmanuel Okoro",
+        "position": "Principal",
+        "department": "administration",
+        "qualification": "M.Ed. Educational Administration",
+        "image": "images/staff6.webp",
+        "experience": "15 years",
+        "specialization": "Educational Leadership and School Management",
+        "bio": "Mr. Emmanuel Okoro is an experienced education professional committed to academic excellence, student development, and effective school administration.",
+        "responsibilities": [
+            "Overseeing academic and administrative operations",
+            "Providing leadership and guidance to staff",
+            "Promoting academic excellence and student discipline"
+        ],
+        "skills": [
+            "Educational Leadership",
+            "Strategic Planning",
+            "Staff Management",
+            "Conflict Resolution",
+            "Decision Making"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Mrs. Grace Nwosu",
+        "position": "Vice Principal",
+        "department": "administration",
+        "qualification": "M.Ed. Educational Management",
+        "image": "images/staff8.webp",
+        "experience": "12 years",
+        "specialization": "School Administration and Student Affairs",
+        "bio": "Mrs. Grace Nwosu is dedicated to maintaining high academic standards and supporting students and teachers in achieving their educational goals.",
+        "responsibilities": [
+            "Supporting the principal in school administration",
+            "Supervising teaching and learning activities",
+            "Coordinating student welfare and discipline"
+        ],
+        "skills": [
+            "School Administration",
+            "Student Counselling",
+            "Team Leadership",
+            "Communication",
+            "Organizational Management"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Mr. Chinedu Eze",
+        "position": "Mathematics Teacher",
+        "department": "science",
+        "qualification": "B.Sc. Mathematics",
+        "image": "images/staff2.webp",
+        "experience": "9 years",
+        "specialization": "Applied Mathematics and Problem Solving",
+        "bio": "Mr. Chinedu Eze is passionate about helping students develop mathematical reasoning, analytical thinking, and practical problem-solving abilities.",
+        "responsibilities": [
+            "Teaching mathematics across assigned classes",
+            "Preparing lesson plans and assessments",
+            "Monitoring students' academic progress"
+        ],
+        "skills": [
+            "Mathematical Analysis",
+            "Problem Solving",
+            "Lesson Planning",
+            "Classroom Management",
+            "Critical Thinking"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Mrs. Cynthia Olua",
+        "position": "Biology Teacher",
+        "department": "science",
+        "qualification": "B.Sc. Biology",
+        "image": "images/staff3.webp",
+        "experience": "8 years",
+        "specialization": "Biological Sciences and Environmental Studies",
+        "bio": "Mr. Joseph Amadi encourages students to understand living organisms, biological processes, and the importance of environmental conservation.",
+        "responsibilities": [
+            "Teaching biology and related subjects",
+            "Conducting practical science lessons",
+            "Encouraging scientific observation and investigation"
+        ],
+        "skills": [
+            "Biological Research",
+            "Laboratory Management",
+            "Scientific Investigation",
+            "Environmental Awareness",
+            "Student Assessment"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Mr. Samuel Iheanacho",
+        "position": "Physics Teacher",
+        "department": "science",
+        "qualification": "B.Sc. Physics",
+        "image": "images/staff1.webp",
+        "experience": "10 years",
+        "specialization": "Applied Physics and Mechanics",
+        "bio": "Mr. Samuel Iheanacho enjoys explaining scientific principles through practical demonstrations and real-world applications.",
+        "responsibilities": [
+            "Teaching physics concepts and principles",
+            "Organizing physics experiments",
+            "Assessing students' understanding of scientific concepts"
+        ],
+        "skills": [
+            "Experimental Physics",
+            "Scientific Analysis",
+            "Laboratory Safety",
+            "Research",
+            "Technical Problem Solving"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Mrs. Chiamaka Obi",
+        "position": "Chemistry Teacher",
+        "department": "science",
+        "qualification": "B.Sc. Chemistry",
+        "image": "images/staff5.webp",
+        "experience": "7 years",
+        "specialization": "Organic and Inorganic Chemistry",
+        "bio": "Mrs. Chiamaka Obi is committed to making chemistry understandable through engaging lessons, laboratory activities, and practical examples.",
+        "responsibilities": [
+            "Teaching chemistry across assigned classes",
+            "Supervising laboratory experiments",
+            "Promoting safe laboratory practices"
+        ],
+        "skills": [
+            "Chemical Analysis",
+            "Laboratory Techniques",
+            "Experimental Design",
+            "Scientific Communication",
+            "Laboratory Safety"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Mr. Peter Anozie",
+        "position": "English Language Teacher",
+        "department": "arts",
+        "qualification": "B.A. English",
+        "image": "images/staff4.webp",
+        "experience": "11 years",
+        "specialization": "English Language and Communication",
+        "bio": "Mr. Peter Anozie helps students develop effective communication, reading comprehension, writing, and language skills.",
+        "responsibilities": [
+            "Teaching English language and grammar",
+            "Developing students' reading and writing abilities",
+            "Preparing language assessments"
+        ],
+        "skills": [
+            "Written Communication",
+            "Grammar Instruction",
+            "Public Speaking",
+            "Reading Comprehension",
+            "Creative Writing"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Mrs. Ifeoma Uche",
+        "position": "Literature Teacher",
+        "department": "arts",
+        "qualification": "B.A. Literature",
+        "image": "images/staff9.webp",
+        "experience": "8 years",
+        "specialization": "African and World Literature",
+        "bio": "Mrs. Ifeoma Uche inspires students to appreciate literature, explore different perspectives, and develop creative and analytical thinking.",
+        "responsibilities": [
+            "Teaching literary works and literary appreciation",
+            "Guiding students in literary analysis",
+            "Encouraging creative expression and reading"
+        ],
+        "skills": [
+            "Literary Analysis",
+            "Creative Writing",
+            "Critical Reading",
+            "Communication",
+            "Research"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Mr. Daniel Madu",
+        "position": "History Teacher",
+        "department": "arts",
+        "qualification": "B.A. History",
+        "image": "images/staff7.webp",
+        "experience": "9 years",
+        "specialization": "African History and Cultural Studies",
+        "bio": "Mr. Daniel Madu encourages students to understand historical events, appreciate cultural heritage, and learn from the past.",
+        "responsibilities": [
+            "Teaching historical events and developments",
+            "Developing students' historical research skills",
+            "Promoting cultural and historical awareness"
+        ],
+        "skills": [
+            "Historical Research",
+            "Critical Analysis",
+            "Cultural Studies",
+            "Academic Writing",
+            "Information Evaluation"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Mrs. Ngozi Ibekwe",
+        "position": "Economics Teacher",
+        "department": "commercial",
+        "qualification": "B.Sc. Economics",
+        "image": "images/staff11.webp",
+        "experience": "10 years",
+        "specialization": "Microeconomics and Development Economics",
+        "bio": "Mrs. Ngozi Ibekwe helps students understand economic principles, financial decisions, markets, and resource management.",
+        "responsibilities": [
+            "Teaching economic theories and principles",
+            "Explaining market and financial concepts",
+            "Assessing students' understanding of economic issues"
+        ],
+        "skills": [
+            "Economic Analysis",
+            "Data Interpretation",
+            "Financial Literacy",
+            "Research",
+            "Critical Thinking"
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Mr. Michael Opara",
+        "position": "Commerce Teacher",
+        "department": "commercial",
+        "qualification": "B.Sc. Business Administration",
+        "image": "images/staff10.webp",
+        "experience": "8 years",
+        "specialization": "Business Operations and Entrepreneurship",
+        "bio": "Mr. Michael Opara introduces students to business principles, commercial activities, entrepreneurship, and responsible business practices.",
+        "responsibilities": [
+            "Teaching commerce and business concepts",
+            "Explaining commercial and trading activities",
+            "Encouraging entrepreneurial thinking"
+        ],
+        "skills": [
+            "Business Planning",
+            "Entrepreneurship",
+            "Business Communication",
+            "Market Research",
+            "Problem Solving"
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Mrs. Esther Onyekachi",
+        "position": "Accounting Teacher",
+        "department": "commercial",
+        "qualification": "B.Sc. Accounting",
+        "image": "images/staff13.webp",
+        "experience": "9 years",
+        "specialization": "Financial Accounting and Bookkeeping",
+        "bio": "Mrs. Esther Onyekachi is passionate about developing students' understanding of financial records, accounting principles, and financial responsibility.",
+        "responsibilities": [
+            "Teaching accounting principles and practices",
+            "Guiding students through bookkeeping exercises",
+            "Preparing accounting assessments"
+        ],
+        "skills": [
+            "Financial Reporting",
+            "Bookkeeping",
+            "Numerical Analysis",
+            "Attention to Detail",
+            "Financial Record Management"
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Mr. Victor Ekwueme",
+        "position": "ICT Teacher",
+        "department": "technology",
+        "qualification": "B.Sc. Computer Science",
+        "image": "images/staff12.webp",
+        "experience": "10 years",
+        "specialization": "Computer Science and Information Technology",
+        "bio": "Mr. Victor Ekwueme helps students develop digital literacy, computational thinking, and practical technology skills.",
+        "responsibilities": [
+            "Teaching ICT and computer science",
+            "Introducing students to digital technologies",
+            "Supervising practical computer activities"
+        ],
+        "skills": [
+            "Computer Programming",
+            "Digital Literacy",
+            "Computer Networking",
+            "Technical Support",
+            "Computational Thinking"
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Mrs. Rita Obasi",
+        "position": "Computer Studies Teacher",
+        "department": "technology",
+        "qualification": "B.Sc. Information Technology",
+        "image": "images/staff14.webp",
+        "experience": "7 years",
+        "specialization": "Computer Applications and Digital Skills",
+        "bio": "Mrs. Rita Obasi is dedicated to helping students develop practical computer skills and use technology responsibly and creatively.",
+        "responsibilities": [
+            "Teaching computer studies",
+            "Guiding students in practical computer applications",
+            "Promoting responsible use of technology"
+        ],
+        "skills": [
+            "Computer Applications",
+            "Digital Documentation",
+            "Spreadsheet Management",
+            "Internet Research",
+            "Digital Communication"
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Mrs. Adaobi Nwachukwu",
+        "position": "Librarian",
+        "department": "administration",
+        "qualification": "B.Sc. Library and Information Science",
+        "image": "images/staff15.webp",
+        "experience": "8 years",
+        "specialization": "Library Management and Information Services",
+        "bio": "Mrs. Adaobi Nwachukwu promotes reading, independent learning, and effective access to educational information and resources.",
+        "responsibilities": [
+            "Managing library resources and collections",
+            "Assisting students with research and information retrieval",
+            "Promoting reading and literacy activities"
+        ],
+        "skills": [
+            "Information Management",
+            "Library Cataloguing",
+            "Research Assistance",
+            "Resource Organization",
+            "Communication"
+        ]
+    }
+]

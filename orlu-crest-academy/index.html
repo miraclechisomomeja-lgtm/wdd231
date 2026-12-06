@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Welcome to Orlu Crest Academy, a private secondary school in Orlu, Imo State, Nigeria, committed to quality education and student development.">
+
+
+    <link rel="icon" href="favicon.ico">
+
+
+    <title>Orlu Crest Academy | Home</title>
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/main.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+        <div class="site-branding">
+            <img src="images/oca-logo.webp" alt="Orlu Crest Academy logo" width="600" height="600">
+
+            <h1>Orlu Crest Academy</h1>
+
+            <p>Building Minds, Shaping Futures.</p>
+        </div>
+        <button id="ham-btn" class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+            ☰ MENU
+        </button>
+        <nav id="nav-bar">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="admissions.html">Admissions</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <img src="images/oca-hero.webp" alt="Students of Orlu Crest Academy standing in front of their school"
+                width="1200" height="600">
+
+            <div class="hero-content">
+                <h2>Welcome to Orlu Crest Academy</h2>
+
+                <p>Building Minds, Shaping Futures.</p>
+                <div class="hero-buttons">
+                    <a href="admissions.html">Apply for Admission</a>
+                    <a href="about.html">Learn More</a>
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- Welcome Section -->
+        <section class="welcome" aria-labelledby="welcome-title">
+
+            <h2 id="welcome-title">Welcome Message</h2>
+
+            <p>
+                Welcome to Orlu Crest Academy, where we are committed
+                to nurturing young minds through quality education,
+                character development, and practical learning. We
+                provide a supportive learning environment that
+                encourages students to discover their potential,
+                develop their talents, and prepare for meaningful
+                contributions to society. At Orlu Crest Academy,
+                we believe that every student deserves the opportunity
+                to learn, grow, and succeed.
+            </p>
+
+        </section>
+
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose-us" aria-labelledby="why-title">
+
+            <h2 id="why-title">Why Choose Us</h2>
+
+            <div class="features">
+
+                <article class="feature-card">
+                    <img src="images/quality-education.svg" alt="Icon for Quality Education">
+                    <h3>Quality Education</h3>
+
+                    <p>
+                        Students receive a well-rounded education
+                        that develops their academic abilities,
+                        critical thinking, creativity, and
+                        problem-solving skills.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <img src="images/qualified-staff.svg" alt="Icon for Qualified Staff">
+                    <h3>Qualified Staff</h3>
+
+                    <p>
+                        Our dedicated and qualified teachers provide
+                        guidance, support, and effective instruction
+                        to help every student reach their full
+                        potential.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <img src="images/good-facilities.svg" alt="Icon for Good Facilities">
+                    <h3>Good Facilities</h3>
+
+                    <p>
+                        Our learning environment provides essential
+                        educational facilities and resources that
+                        support classroom instruction, practical
+                        learning, and students' overall development.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section>
+            <div class="ann-upevent">
+                <!-- School Announcements Section -->
+                <section class="announcements" aria-labelledby="announcements-title">
+
+                    <h2 id="announcements-title">School Announcements</h2>
+
+                    <div class="announcement-list"></div>
+
+                </section>
+
+
+                <!-- Upcoming Events Section -->
+                <section class="upcoming-events" aria-labelledby="events-title">
+
+                    <h2 id="events-title">Upcoming Events</h2>
+
+                    <div class="event-list"></div>
+
+                </section>
+
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+
+            <!-- School Information -->
+            <div class="footer-school">
+                <h2>Orlu Crest Academy</h2>
+
+                <p>Building Minds, Shaping Futures.</p>
+
+                <p>Orlu, Imo State, Nigeria.</p>
+            </div>
+
+
+            <!-- Quick Navigation -->
+            <div class="footer-navigation">
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                </ul>
+            </div>
+
+
+            <!-- Contact Information -->
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+
+                <p>
+                    Email:
+                    <a href="mailto:info@orlucrestacademy.edu.ng">
+                        info@orlucrestacademy.edu.ng
+                    </a>
+                </p>
+
+                <p>
+                    Phone:
+                    <a href="tel:+2348000000000">
+                        +234 800 000 0000
+                    </a>
+                </p>
+
+                <p>Location: Orlu, Imo State, Nigeria</p>
+            </div>
+
+
+            <!-- Social Media -->
+            <nav class="footer-social" aria-label="Social media">
+                <h3>Follow Us</h3>
+
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                Orlu Crest Academy. All rights reserved.
+            </p>
+
+            <a href="attributions.html">Attributions</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

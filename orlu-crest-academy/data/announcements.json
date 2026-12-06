@@ -1,0 +1,16 @@
+[
+    {
+        "title": "Admission Applications",
+        "description": "Applications are welcome from parents and guardians seeking quality secondary education for their children. Visit our Admissions page to learn about the application requirements and process.",
+        "link": "admissions.html",
+        "linkText": "Admission Information"
+    },
+    {
+        "title": "Academic Session Information",
+        "description": "Parents and students are encouraged to stay informed about academic activities, school schedules, and important updates throughout the school session."
+    },
+    {
+        "title": "Parent-School Communication",
+        "description": "We value strong partnerships between parents and the school. Parents are encouraged to maintain regular communication with the school regarding their children's academic progress and development."
+    }
+]

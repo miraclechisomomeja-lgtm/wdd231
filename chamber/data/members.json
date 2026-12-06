@@ -4,7 +4,7 @@
       "name": "Orlu Grand Hotels",
       "address": "15 Ebenator Road Orlu",
       "phone": "08012345678",
-      "website": "https://orlugrandhotel.com",
+      "website": "https://hotels.ng/hotels-in-imo/orlu/2",
       "image": "hotel.svg",
       "membershipLevel": 3,
       "description": "Hotel and hospitality services"
@@ -13,7 +13,7 @@
       "name": "Sunrise Supermarket",
       "address": "45 International Market Orlu",
       "phone": "08012345678",
-      "website": "https://sunrise.com",
+      "website": "https://ng.worldorgs.com/catalog/orlu/grocery-store/richardokekegroceriesstore",
       "image": "sunrise.svg",
       "membershipLevel": 1,
       "description": "Retail"
@@ -22,7 +22,7 @@
       "name": "Eastern Logistics",
       "address": "18 Owerri Road Orlu",
       "phone": "08012350978",
-      "website": "https://easternlogistic.com",
+      "website": "https://viscorner.com/logistics-services/supply-chain-management/orlu",
       "image": "eastern-logistics.svg",
       "membershipLevel": 2,
       "description": "Transportation"
@@ -31,7 +31,7 @@
       "name": "Prime Furniture Works",
       "address": "64 Ngumoha Road Orlu",
       "phone": "08012342367",
-      "website": "https://primefurniturework.com",
+      "website": "https://zuwanu.com/store/pfc-furniture-company/",
       "image": "prime-furniture.svg",
       "membershipLevel": 3,
       "description": "Manufacturing"
@@ -49,7 +49,7 @@
       "name": "Orlu Restaurant & Lounge",
       "address": "89 Nkwitor Junction Orlu",
       "phone": "08012487378",
-      "website": "https://orlulounge.com",
+      "website": "https://hotels.ng/hotels-in-imo/orlu/with-restaurants",
       "image": "lounge.svg",
       "membershipLevel": 2,
       "description": "Restaurant, Dining and Leisure Services"
@@ -58,17 +58,16 @@
       "name": "White Rose Pharmacy",
       "address": "55 BSC Road Orlu",
       "phone": "09042345678",
-      "website": "https://whiterosepharmacy.com",
+      "website": "https://www.facebook.com/StBenedictAcharaGreenPharmacy/",
       "image": "white-rose-pharmacy.svg",
       "membershipLevel": 1,
       "description": "Wholesale pharmaceuticals"
     },
-
     {
       "name": "Greenfield Pharmacy",
       "address": "8 Mgbee Road Orlu",
       "phone": "09042345678",
-      "website": "https://greenfield.com",
+      "website": "https://drugstore.ng/online-pharmacy/imo/orlu?srsltid=AY6E961_nWGtLaIfZEP1QqFT-NaoQWOY6aH3DNJh_dnYmIG50b9SacSx",
       "image": "greenfield-pharmacy.svg",
       "membershipLevel": 1,
       "description": "Wholesale pharmacy"
@@ -77,7 +76,7 @@
       "name": "Sunlight Electronics",
       "address": "54 Saint Joseph Orlu",
       "phone": "09042345678",
-      "website": "https://sunlight.com",
+      "website": "https://mobimarket.ng/city-category-products/Orlu/Electricals%20&%20Electronics/IMO",
       "image": "sunlight-electronics.svg",
       "membershipLevel": 1,
       "description": "Electronics and home appliances"

@@ -29,12 +29,13 @@
         grid-template-columns: repeat(3, 1fr);
     }
 
-    .directory-main {
-        max-width: 1200px;
-    }
 
     #weather {
         margin-top: 0;
+    }
+
+    #weather h2 {
+        margin-top: 2.2rem;
     }
 
     #weather-forecast {
@@ -52,7 +53,6 @@
     .home-info {
         grid-template-columns: 1fr 1fr;
         align-items: stretch;
-        margin-bottom: 2rem;
     }
 
     .home-info>section {
@@ -73,16 +73,22 @@
 
     .join-page form {
         grid-column: 1;
-        margin-bottom: 0;
+        height: 100%;
+        justify-content: space-between;
+
     }
 
     .membership-options {
         grid-column: 2;
-        grid-row: 2;
+
     }
 
     .discover-grid {
         grid-template-columns: 1fr 1fr;
+    }
+
+    .discover-grid article img:hover {
+        transform: scale(1.05);
     }
 
 
