@@ -121,17 +121,6 @@ async function loadAnnouncements() {
 
             article.appendChild(description);
 
-            if (announcement.link && announcement.linkText) {
-
-                const link = document.createElement("a");
-
-                link.href = announcement.link;
-
-                link.textContent = announcement.linkText;
-
-                article.appendChild(link);
-
-            }
 
             announcementList.appendChild(article);
 

@@ -1,0 +1,465 @@
+/* ========================================
+   ORLU CREST ACADEMY
+   LARGE SCREEN STYLESHEET
+======================================== */
+
+
+/* ========================================
+   1. DESKTOP HEADER
+======================================== */
+
+@media screen and (min-width: 48rem) {
+
+    header {
+        flex-wrap: nowrap;
+    }
+
+    .site-branding img {
+        width: 70px;
+        height: 70px;
+        margin: 0;
+    }
+
+    .site-branding .site-title {
+        font-size: 1.6rem;
+        white-space: nowrap;
+    }
+
+    .site-branding p:not(.site-title) {
+        font-size: 0.85rem;
+    }
+
+    #nav-bar,
+    #nav-bar.show {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        width: auto;
+    }
+
+    #nav-bar a {
+        padding: 0.75rem 1rem;
+        text-align: center;
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+
+    /* ========================================
+       2. GENERAL PAGE LAYOUT
+    ======================================== */
+
+    main {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    main > section {
+        padding: 3rem 5%;
+    }
+
+
+    /* ========================================
+       3. HOMEPAGE HERO
+    ======================================== */
+
+    .hero {
+        min-height: 450px;
+        padding: 0;
+    }
+
+    .hero-content {
+        top: 20%;
+        left: 10%;
+        width: 80%;
+        padding: 2rem;
+    }
+
+    .hero h1,
+    .hero h2 {
+        font-size: 2.8rem;
+    }
+
+    .hero p {
+        font-size: 1.5rem;
+        max-width: 800px;
+    }
+
+    .hero-buttons {
+        flex-direction: row;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .hero-buttons a {
+        min-width: 250px;
+        text-align: center;
+    }
+
+
+    /* ========================================
+       4. WELCOME SECTION
+    ======================================== */
+
+    .welcome {
+        text-align: center;
+        padding: 3rem 12%;
+    }
+
+    .welcome h2 {
+        font-size: 2rem;
+    }
+
+    .welcome p {
+        max-width: 900px;
+        margin: 1rem auto;
+        line-height: 1.8;
+    }
+
+
+    /* ========================================
+       5. WHY CHOOSE US
+    ======================================== */
+
+    .features {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+        align-items: stretch;
+    }
+
+
+    /* ========================================
+       6. ANNOUNCEMENTS AND EVENTS
+    ======================================== */
+
+    .announcements,
+    .upcoming-events {
+        text-align: center;
+        width: 100%;
+    }
+
+    .announcement-list,
+    .event-list {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .announcement-list article,
+    .event-list article {
+        text-align: left;
+    }
+
+    .ann-upevent {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+    }
+
+
+    /* ========================================
+       7. ABOUT PAGE
+    ======================================== */
+
+    .page-intro {
+        padding: 3rem 10%;
+        text-align: center;
+    }
+
+    .page-intro h1 {
+        font-size: 2.5rem;
+    }
+
+    .school-history {
+        padding: 3rem 8%;
+    }
+
+    .school-history p {
+        max-width: 1000px;
+        margin: 1rem auto;
+        line-height: 1.8;
+    }
+
+
+    /* ========================================
+       8. VISION AND MISSION
+    ======================================== */
+
+    .vision-mission-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .vision,
+    .mission {
+        padding: 2rem;
+    }
+
+
+    /* ========================================
+       9. CORE VALUES
+    ======================================== */
+
+    .values-list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    .value-card {
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+
+    /* ========================================
+       10. ACADEMIC PROGRAMMES
+    ======================================== */
+
+    .programme-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .programme-card {
+        padding: 1.5rem;
+    }
+
+
+    /* ========================================
+       11. SCHOOL FACILITIES
+    ======================================== */
+
+    .facilities-list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    .facility-card {
+        padding: 1.5rem;
+    }
+
+    .facility-card img {
+        height: 200px;
+    }
+
+
+    /* ========================================
+       12. STAFF DIRECTORY
+    ======================================== */
+
+    .staff-search,
+    .staff-filter {
+        max-width: 500px;
+        margin: 1rem auto;
+    }
+
+    .staff-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+
+    /* ========================================
+       13. STAFF PROFILE DIALOG
+    ======================================== */
+
+    #staff-dialog {
+        width: min(700px, 85%);
+        max-width: 700px;
+        margin: auto;
+    }
+
+    .dialog-content {
+        padding: 2rem;
+    }
+
+
+    /* ========================================
+       14. ADMISSIONS PAGE
+    ======================================== */
+
+    .admissions-intro {
+        text-align: center;
+        padding: 3rem 10%;
+    }
+
+    .admissions-intro h1 {
+        font-size: 2.5rem;
+    }
+
+    .requirements-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .requirement-card {
+        padding: 1.5rem;
+    }
+
+
+    /* ========================================
+       15. APPLICATION PROCESS
+    ======================================== */
+
+    .process-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .process-step {
+        padding: 1.5rem;
+    }
+
+
+    /* ========================================
+       16. FREQUENTLY ASKED QUESTIONS
+    ======================================== */
+
+    .faq-list {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .faq-item {
+        margin-bottom: 1rem;
+    }
+
+
+    /* ========================================
+       17. ONLINE APPLICATION FORM
+    ======================================== */
+
+    .online-application {
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    #application-form {
+        padding: 2rem;
+    }
+
+    #application-form fieldset {
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    #application-form .form-group {
+        display: block;
+        margin-bottom: 1.25rem;
+    }
+
+    #application-form .form-group > div {
+        width: 100%;
+    }
+
+    #application-form .form-declaration {
+        margin-top: 1.5rem;
+    }
+
+
+    /* ========================================
+       18. APPLICATION SUMMARY
+    ======================================== */
+
+    .application-summary {
+        max-width: 900px;
+        margin: 3rem auto;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    #application-details {
+        padding: 1.5rem;
+    }
+
+
+    /* ========================================
+       19. ATTRIBUTIONS PAGE
+    ======================================== */
+
+    .attribution-section {
+        padding: 1.5rem 2rem;
+        margin-bottom: 1.5rem;
+    }
+
+
+    /* ========================================
+       20. FOOTER
+    ======================================== */
+
+    footer {
+        padding: 3rem 5% 1rem;
+    }
+
+    .footer-content {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .footer-school,
+    .footer-navigation,
+    .footer-contact,
+    .footer-social {
+        padding: 1rem;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        margin-top: 2rem;
+    }
+
+}
+
+
+/* ========================================
+   EXTRA LARGE SCREENS
+======================================== */
+
+@media screen and (min-width: 68.75rem) {
+
+    .staff-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .values-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .programme-list {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .facilities-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .requirements-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .process-list {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .social {
+        padding: 1rem;
+    }
+
+}
