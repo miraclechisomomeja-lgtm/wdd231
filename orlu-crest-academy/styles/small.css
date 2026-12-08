@@ -234,8 +234,11 @@ main>section {
     padding: 2.5rem 1rem;
 }
 
-main>section>h2 {
+main>section>h1 {
     text-align: center;
+   font-family: var(--heading-font);
+    color: var(--white);
+  
 }
 
 main>section>p {
