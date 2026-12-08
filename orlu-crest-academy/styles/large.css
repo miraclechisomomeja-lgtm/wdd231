@@ -75,11 +75,9 @@
 
     .hero-buttons {
         display: flex;
-        flex-direction: column;
-        align-items: center;
+        flex-direction: row;
+        justify-content: center;
         gap: 1rem;
-        width: 100%;
-        margin-top: 1.5rem;
     }
 
     .hero-buttons a {
@@ -367,9 +365,10 @@
 
     .application-summary {
         max-width: 900px;
-        margin: 3rem auto;
+        margin: 3rem auto;text-align: center;
         padding: 2rem;
     }
+
 
     #application-details {
         padding: 1.5rem;
@@ -450,5 +449,9 @@
     .footer-content {
         grid-template-columns: repeat(4, 1fr);
     }
+    .social {
+        padding: 1rem;
+    }
+
 
 }

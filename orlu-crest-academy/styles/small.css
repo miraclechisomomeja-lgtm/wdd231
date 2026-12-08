@@ -96,9 +96,6 @@ button {
     cursor: pointer;
 }
 
-ul {
-    padding-left: 1.5rem;
-}
 
 :focus-visible {
     outline: 3px solid var(--secondary-color);
@@ -107,7 +104,7 @@ ul {
 
 
 /* =========================================
-   4. HEADER
+]   4. HEADER
 ========================================= */
 
 header {
@@ -262,6 +259,7 @@ main>section>p {
     left: 5%;
     width: 90%;
     background-color: rgba(112 44 59 / 75%);
+    border-radius: 8px;
     padding: 1.5rem 1rem;
 }
 
@@ -883,6 +881,7 @@ legend {
 .application-summary {
     max-width: 850px;
     margin: 2rem auto;
+    text-align: center;
     background-color: var(--light-background);
     border-radius: var(--border-radius);
 }
@@ -934,8 +933,18 @@ legend {
     border-bottom: 1px solid var(--secondary-color);
 }
 
+.attribution-section nav {
+    margin-bottom: 1rem;
+}
+
 .attribution-section ul {
     margin-bottom: 1rem;
+    padding: 1rem;
+    margin: 0 auto;
+}
+
+.attribution-section a {
+    text-decoration: underline;
 }
 
 
@@ -1009,13 +1018,24 @@ footer h3 {
     color: var(--secondary-color);
 }
 
+.social {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 
-/* =========================================
-   27. REDUCED MOTION
-========================================= */
+}
 
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
+
+.social a:hover {
+    background-color: var(--secondary-color);
+}
+
+.social-images {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-images img {
+    width: 40px;
+    height: 40px;
 }
