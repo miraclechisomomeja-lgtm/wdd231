@@ -1,17 +1,18 @@
 /* ========================================
    ORLU CREST ACADEMY
    LARGE SCREEN STYLESHEET
-   ======================================== */
+======================================== */
 
 
 /* ========================================
    1. DESKTOP HEADER
-   ======================================== */
+======================================== */
 
 @media screen and (min-width: 48rem) {
 
-
-
+    header {
+        flex-wrap: nowrap;
+    }
 
     .site-branding img {
         width: 70px;
@@ -19,51 +20,64 @@
         margin: 0;
     }
 
-    .site-branding h1 {
+    .site-branding .site-title {
         font-size: 1.6rem;
         white-space: nowrap;
     }
 
+    .site-branding p:not(.site-title) {
+        font-size: 0.85rem;
+    }
 
-    nav,
-    nav.show {
+    #nav-bar,
+    #nav-bar.show {
         display: flex;
         flex-direction: row;
         justify-content: center;
+        width: auto;
+    }
+
+    #nav-bar a {
+        padding: 0.75rem 1rem;
+        text-align: center;
     }
 
     .hamburger {
         display: none;
     }
 
+
     /* ========================================
        2. GENERAL PAGE LAYOUT
-       ======================================== */
+    ======================================== */
 
     main {
         max-width: 1400px;
         margin: 0 auto;
     }
 
-    main>section {
+    main > section {
         padding: 3rem 5%;
     }
 
 
     /* ========================================
        3. HOMEPAGE HERO
-       ======================================== */
+    ======================================== */
 
     .hero {
         min-height: 450px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
         padding: 0;
     }
 
+    .hero-content {
+        top: 20%;
+        left: 10%;
+        width: 80%;
+        padding: 2rem;
+    }
+
+    .hero h1,
     .hero h2 {
         font-size: 2.8rem;
     }
@@ -74,7 +88,6 @@
     }
 
     .hero-buttons {
-        display: flex;
         flex-direction: row;
         justify-content: center;
         gap: 1rem;
@@ -88,7 +101,7 @@
 
     /* ========================================
        4. WELCOME SECTION
-       ======================================== */
+    ======================================== */
 
     .welcome {
         text-align: center;
@@ -108,7 +121,7 @@
 
     /* ========================================
        5. WHY CHOOSE US
-       ======================================== */
+    ======================================== */
 
     .features {
         display: grid;
@@ -118,15 +131,14 @@
     }
 
 
-
-
     /* ========================================
        6. ANNOUNCEMENTS AND EVENTS
-       ======================================== */
+    ======================================== */
 
     .announcements,
     .upcoming-events {
         text-align: center;
+        width: 100%;
     }
 
     .announcement-list,
@@ -141,29 +153,23 @@
         text-align: left;
     }
 
-
-    /* Place announcements and events side by side */
-    .announcements,
-    .upcoming-events {
-        width: 100%;
-    }
-
     .ann-upevent {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 2.5rem;
     }
 
+
     /* ========================================
        7. ABOUT PAGE
-       ======================================== */
+    ======================================== */
 
     .page-intro {
         padding: 3rem 10%;
         text-align: center;
     }
 
-    .page-intro h2 {
+    .page-intro h1 {
         font-size: 2.5rem;
     }
 
@@ -180,7 +186,7 @@
 
     /* ========================================
        8. VISION AND MISSION
-       ======================================== */
+    ======================================== */
 
     .vision-mission-container {
         display: grid;
@@ -196,7 +202,7 @@
 
     /* ========================================
        9. CORE VALUES
-       ======================================== */
+    ======================================== */
 
     .values-list {
         display: grid;
@@ -212,7 +218,7 @@
 
     /* ========================================
        10. ACADEMIC PROGRAMMES
-       ======================================== */
+    ======================================== */
 
     .programme-list {
         display: grid;
@@ -227,7 +233,7 @@
 
     /* ========================================
        11. SCHOOL FACILITIES
-       ======================================== */
+    ======================================== */
 
     .facilities-list {
         display: grid;
@@ -246,7 +252,7 @@
 
     /* ========================================
        12. STAFF DIRECTORY
-       ======================================== */
+    ======================================== */
 
     .staff-search,
     .staff-filter {
@@ -263,7 +269,7 @@
 
     /* ========================================
        13. STAFF PROFILE DIALOG
-       ======================================== */
+    ======================================== */
 
     #staff-dialog {
         width: min(700px, 85%);
@@ -278,11 +284,15 @@
 
     /* ========================================
        14. ADMISSIONS PAGE
-       ======================================== */
+    ======================================== */
 
     .admissions-intro {
         text-align: center;
         padding: 3rem 10%;
+    }
+
+    .admissions-intro h1 {
+        font-size: 2.5rem;
     }
 
     .requirements-list {
@@ -298,7 +308,7 @@
 
     /* ========================================
        15. APPLICATION PROCESS
-       ======================================== */
+    ======================================== */
 
     .process-list {
         display: grid;
@@ -313,7 +323,7 @@
 
     /* ========================================
        16. FREQUENTLY ASKED QUESTIONS
-       ======================================== */
+    ======================================== */
 
     .faq-list {
         max-width: 900px;
@@ -327,7 +337,7 @@
 
     /* ========================================
        17. ONLINE APPLICATION FORM
-       ======================================== */
+    ======================================== */
 
     .online-application {
         max-width: 1000px;
@@ -344,13 +354,11 @@
     }
 
     #application-form .form-group {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 1.5rem;
-        align-items: start;
+        display: block;
+        margin-bottom: 1.25rem;
     }
 
-    #application-form .form-group>div {
+    #application-form .form-group > div {
         width: 100%;
     }
 
@@ -361,14 +369,14 @@
 
     /* ========================================
        18. APPLICATION SUMMARY
-       ======================================== */
+    ======================================== */
 
     .application-summary {
         max-width: 900px;
-        margin: 3rem auto;text-align: center;
+        margin: 3rem auto;
+        text-align: center;
         padding: 2rem;
     }
-
 
     #application-details {
         padding: 1.5rem;
@@ -377,7 +385,7 @@
 
     /* ========================================
        19. ATTRIBUTIONS PAGE
-       ======================================== */
+    ======================================== */
 
     .attribution-section {
         padding: 1.5rem 2rem;
@@ -387,7 +395,7 @@
 
     /* ========================================
        20. FOOTER
-       ======================================== */
+    ======================================== */
 
     footer {
         padding: 3rem 5% 1rem;
@@ -418,7 +426,7 @@
 
 /* ========================================
    EXTRA LARGE SCREENS
-   ======================================== */
+======================================== */
 
 @media screen and (min-width: 68.75rem) {
 
@@ -449,9 +457,9 @@
     .footer-content {
         grid-template-columns: repeat(4, 1fr);
     }
+
     .social {
         padding: 1rem;
     }
-
 
 }

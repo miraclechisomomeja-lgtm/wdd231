@@ -121,6 +121,18 @@ async function loadAnnouncements() {
 
             article.appendChild(description);
 
+            if (announcement.link && announcement.linkText) {
+
+                const link = document.createElement("a");
+
+                link.href = announcement.link;
+
+                link.textContent = announcement.linkText;
+
+                article.appendChild(link);
+
+            }
+
             announcementList.appendChild(article);
 
         });
@@ -241,7 +253,7 @@ if (applicationForm) {
 
 
 // ==========================================
-// 9. APPLICATION SUMMARY USING URL PARAMETERS
+// 9. APPLICATION SUMMARY USING URL PARAMETERS AND LOCAL STORAGE
 // ==========================================
 
 const applicationDetails = document.querySelector("#application-details");
@@ -249,6 +261,22 @@ const applicationDetails = document.querySelector("#application-details");
 if (applicationDetails) {
 
     const searchParams = new URLSearchParams(window.location.search);
+
+    // RETRIEVE SAVED APPLICATION FROM LOCAL STORAGE
+    const savedApplication = localStorage.getItem("ocaApplication");
+
+    // USE SAVED INFORMATION IF URL PARAMETERS ARE EMPTY
+    if (searchParams.size === 0 && savedApplication) {
+
+        const storedData = JSON.parse(savedApplication);
+
+        Object.entries(storedData).forEach(([key, value]) => {
+
+            searchParams.append(key, value);
+
+        });
+
+    }
 
     applicationDetails.innerHTML = "";
 

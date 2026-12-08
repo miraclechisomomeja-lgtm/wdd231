@@ -5,10 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="author" content="Chisom Miracle Omeja">
+
     <meta name="description" content="Review your admission application information submitted to Orlu Crest Academy.">
 
-    <link rel="icon" href="favicon.ico">
+    <meta property="og:title" content="Application Summary | Orlu Crest Academy">
+    <meta property="og:description" content="View your submitted admission application details for Orlu Crest Academy.">
+    <meta property="og:image"
+        content="https://miraclechisomomeja-lgtm.github.io/wdd231/orlu-crest-academy/images/oca-hero.webp">
+    <meta property="og:url"
+        content="https://miraclechisomomeja-lgtm.github.io/wdd231/orlu-crest-academy/application.html">
 
+    <link rel="icon" href="favicon.ico">
 
     <title>Application Summary | Orlu Crest Academy</title>
 
@@ -26,13 +34,15 @@
         <div class="site-branding">
             <img src="images/oca-logo.webp" alt="Orlu Crest Academy logo" width="80" height="80">
 
-            <h1>Orlu Crest Academy</h1>
+            <p class="site-title">Orlu Crest Academy</p>
 
             <p>Building Minds, Shaping Futures.</p>
         </div>
+
         <button id="ham-btn" class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
             ☰ MENU
         </button>
+
         <nav id="nav-bar">
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
@@ -45,7 +55,7 @@
 
         <section class="application-summary" aria-labelledby="summary-title">
 
-            <h2 id="summary-title">Application Summary</h2>
+            <h1 id="summary-title">Application Summary</h1>
 
             <p>
                 Thank you for submitting an admission application
@@ -54,7 +64,6 @@
             </p>
 
             <div id="application-details"></div>
-
 
             <a href="admissions.html">Return to Admissions</a>
 
@@ -76,8 +85,7 @@
                 <p>Orlu, Imo State, Nigeria.</p>
             </div>
 
-
-            <!-- Quick Navigation -->
+            <!-- Quick Navigation and Project Video -->
             <div class="footer-navigation">
                 <h3>Quick Links</h3>
 
@@ -86,12 +94,18 @@
                     <li><a href="about.html">About Us</a></li>
                     <li><a href="admissions.html">Admissions</a></li>
                 </ul>
-                <h3>Project Video</h3>
-                <a href="https://www.loom.com/share/e62d1b4ab63b45939323019a5d4212bc" target="_blank"
-                    rel="noopener noreferrer">Watch
-                    the Project Video</a>
-            </div>
 
+                <!-- Project Video -->
+                <h3>Project Video</h3>
+
+                <ul>
+                    <li>
+                        <a href="https://www.loom.com/share/e62d1b4ab63b45939323019a5d4212bc" target="_blank" rel="noopener noreferrer">
+                            Watch JavaScript Demonstration
+                        </a>
+                    </li>
+                </ul>
+            </div>
 
             <!-- Contact Information -->
             <div class="footer-contact">
@@ -117,17 +131,23 @@
             <!-- Social Media -->
             <div class="social">
                 <h3>Social Link</h3>
+
                 <div class="social-images">
-                    <a href="https://m.facebook.com" target="_blank" rel="noopener"><img src="images/facebook.svg"
-                            alt="Facebook" width="16" height="16"></a>
-                    <a href="https://github.com/miraclechisomomeja-lgtm" target="_blank" rel="noopener"><img
-                            src="images/github.svg" alt="Github" width="16" height="16"></a>
-                    <a href="https://www.linkedin.com/in/miraclechisomomeja" target="_blank" rel="noopener"><img
-                            src="images/linkedin.svg" alt="Linkedin" width="16" height="16"></a>
+                    <a href="https://m.facebook.com" target="_blank" rel="noopener">
+                        <img src="images/facebook.svg" alt="Facebook" width="16" height="16">
+                    </a>
+
+                    <a href="https://github.com/miraclechisomomeja-lgtm" target="_blank" rel="noopener">
+                        <img src="images/github.svg" alt="Github" width="16" height="16">
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/miraclechisomomeja" target="_blank" rel="noopener">
+                        <img src="images/linkedin.svg" alt="Linkedin" width="16" height="16">
+                    </a>
                 </div>
             </div>
-        </div>
 
+        </div>
 
         <!-- Copyright -->
         <div class="footer-bottom">
