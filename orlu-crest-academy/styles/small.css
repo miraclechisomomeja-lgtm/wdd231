@@ -261,12 +261,8 @@ main > section > p {
     padding: 1.5rem 1rem;
 }
 
-<<<<<<< HEAD
 .hero h1,
 .hero h2 {
-=======
-.hero h1 {
->>>>>>> e1056c1742a03be6f423712efe5da7046710b745
     color: var(--white);
     font-size: 2rem;
     margin-bottom: 1rem;
