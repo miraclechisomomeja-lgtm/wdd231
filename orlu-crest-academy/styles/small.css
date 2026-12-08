@@ -45,6 +45,16 @@ body {
     line-height: 1.6;
 }
 
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
 
 h1,
 h2,
@@ -61,7 +71,7 @@ h1 {
 }
 
 h2 {
-   font-size: 1.8rem;
+    font-size: 1.8rem;
     margin-bottom: 1rem;
 }
 
@@ -224,17 +234,17 @@ main {
     margin: 0 auto;
 }
 
-main > section {
+main>section {
     padding: 2.5rem 1rem;
 }
 
-main > section > h1,
-main > section > h2 {
+main>section>h1,
+main>section>h2 {
     text-align: center;
-  
+
 }
 
-main > section > p {
+main>section>p {
     max-width: 850px;
     margin: 0 auto 1.5rem;
 }
@@ -435,7 +445,7 @@ main > section > p {
     margin-bottom: 1rem;
 }
 
-.admissions-intro > a {
+.admissions-intro>a {
     display: inline-block;
     padding: 0.8rem 1.5rem;
     background-color: var(--primary-color);
@@ -444,7 +454,7 @@ main > section > p {
     font-weight: bold;
 }
 
-.admissions-intro > a:hover {
+.admissions-intro>a:hover {
     background-color: #54202C;
     text-decoration: none;
 }
@@ -604,7 +614,7 @@ main > section > p {
     margin-top: 2rem;
 }
 
-.staff-container > article {
+.staff-container>article {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -886,7 +896,7 @@ legend {
     border-radius: var(--border-radius);
 }
 
-.application-summary > p {
+.application-summary>p {
     text-align: center;
 }
 
@@ -897,6 +907,7 @@ legend {
     border-left: 4px solid var(--secondary-color);
     border-radius: var(--border-radius);
     overflow-wrap: anywhere;
+    min-height: 400px;
 }
 
 #application-details p {
@@ -908,7 +919,7 @@ legend {
     border-bottom: none;
 }
 
-.application-summary > a {
+.application-summary>a {
     display: inline-block;
     padding: 0.8rem 1.5rem;
     background-color: var(--primary-color);
@@ -917,7 +928,7 @@ legend {
     font-weight: bold;
 }
 
-.application-summary > a:hover {
+.application-summary>a:hover {
     background-color: #54202C;
     text-decoration: none;
 }
