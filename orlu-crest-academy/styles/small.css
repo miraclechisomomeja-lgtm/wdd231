@@ -145,7 +145,7 @@ header {
     margin: 0;
 }
 
-.site-branding p {
+.site-branding .text-below {
     grid-column: 2;
     grid-row: 2;
     color: var(--white);
